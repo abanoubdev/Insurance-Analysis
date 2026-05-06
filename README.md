@@ -91,3 +91,4 @@ https://docs.google.com/presentation/d/15ZyFjKwGtbVYZ7bEcj65Qx9TFQNlkM3z/edit?sl
 * **Incomplete Data:** 2,727 rows were dropped due to missing ages; this may bias the age-based findings.
 * **Reporting Bias:** Old records are likely incomplete, particularly for non-fatal encounters.
 * **Scope:** This analysis is specific to Australia and major global hotspots; results may not generalize to emerging regions.
+# Insurance_Analysis_Project
